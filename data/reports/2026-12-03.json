@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "date": "2026-12-03",
-  "generated_at_utc": "2026-12-02T16:27:07.604852+00:00",
+  "generated_at_utc": "2026-12-02T23:01:53.944966+00:00",
   "run_provenance": {
-    "run_started_at_utc": "2026-12-02T16:26:12.136371+00:00",
-    "analysis_as_of_jst": "2026-12-03T01:26:12.136371+09:00",
+    "run_started_at_utc": "2026-12-02T23:00:01.878604+00:00",
+    "analysis_as_of_jst": "2026-12-03T08:00:01.878604+09:00",
     "target_date": "2026-12-03",
     "run_kind": "live_date",
-    "input_snapshot_sha256": "c234b0a726891a694d5c4b5cade8200609db1bafad621e7e13d770d99c89e304",
-    "source_commit": "94cd74c78200c83dde4b4357f1c199b467a24b0c"
+    "input_snapshot_sha256": "e7892308bed93b36131f19f43b120f9f982bc37551179cb842fd9cc59ce89e57",
+    "source_commit": "a9d73b1a6545ea7214d972a7b8a1b49d17c42d14"
   },
   "backtest": {
     "settings_name": "本番適用 SBIゼロ革命・日計り信用",
@@ -78,18 +78,18 @@
         }
       ],
       "metrics_snapshot": {
-        "gross_ar_pct": 52.71,
-        "gross_risk_pct": 14.88,
-        "gross_rr": 3.543,
+        "gross_ar_pct": 52.15,
+        "gross_risk_pct": 14.9,
+        "gross_rr": 3.5,
         "gross_mdd_pct": -17.19,
-        "net_pre_tax_ar_pct": 3.04,
-        "net_pre_tax_rr": 0.205,
-        "net_pre_tax_mdd_pct": -28.26,
-        "net_after_tax_ar_pct": 0.57,
-        "net_after_tax_risk_pct": 15.19,
-        "net_after_tax_rr": 0.038,
-        "net_after_tax_mdd_pct": -29.38,
-        "n_days": 726.0,
+        "net_pre_tax_ar_pct": 2.48,
+        "net_pre_tax_rr": 0.166,
+        "net_pre_tax_mdd_pct": -29.06,
+        "net_after_tax_ar_pct": 0.01,
+        "net_after_tax_risk_pct": 15.21,
+        "net_after_tax_rr": 0.001,
+        "net_after_tax_mdd_pct": -30.17,
+        "n_days": 727.0,
         "cost_drag_pct": 49.67,
         "tax_drag_pct": 2.47,
         "profitability_components": {
@@ -121,67 +121,67 @@
       "gross": [
         {
           "Strategy": "PCA SUB (Gross)",
-          "AR(%)": 6.87,
-          "Risk(%)": 13.72,
-          "R/R": 0.501,
+          "AR(%)": 6.24,
+          "Risk(%)": 13.78,
+          "R/R": 0.453,
           "MDD(%)": -42.98,
-          "N_days": 1151
+          "N_days": 1152
         }
       ],
       "net_pre_tax": [
         {
           "Strategy": "PCA SUB (Net Pre-Tax)",
-          "AR(%)": -43.51,
-          "Risk(%)": 13.72,
-          "R/R": -3.171,
+          "AR(%)": -44.13,
+          "Risk(%)": 13.78,
+          "R/R": -3.203,
           "MDD(%)": -88.01,
-          "N_days": 1151
+          "N_days": 1152
         }
       ],
       "net_after_tax": [
         {
           "Strategy": "PCA SUB (Net After-Tax)",
-          "AR(%)": -43.51,
-          "Risk(%)": 13.72,
-          "R/R": -3.171,
+          "AR(%)": -44.13,
+          "Risk(%)": 13.78,
+          "R/R": -3.203,
           "MDD(%)": -88.01,
-          "N_days": 1151
+          "N_days": 1152
         }
       ],
       "meta_rule_gross": [
         {
           "Strategy": "PCA SUB + rule_406_no_flip (Gross)",
-          "AR(%)": 52.71,
-          "Risk(%)": 14.88,
-          "R/R": 3.543,
+          "AR(%)": 52.15,
+          "Risk(%)": 14.9,
+          "R/R": 3.5,
           "MDD(%)": -17.19,
-          "N_days": 726
+          "N_days": 727
         }
       ],
       "meta_rule_net_pre_tax": [
         {
           "Strategy": "PCA SUB + rule_406_no_flip",
-          "AR(%)": 3.04,
-          "Risk(%)": 14.86,
-          "R/R": 0.205,
-          "MDD(%)": -28.26,
-          "N_days": 726
+          "AR(%)": 2.48,
+          "Risk(%)": 14.88,
+          "R/R": 0.166,
+          "MDD(%)": -29.06,
+          "N_days": 727
         }
       ],
       "meta_rule_net_after_tax": [
         {
           "Strategy": "PCA SUB + rule_406_no_flip (After-Tax)",
-          "AR(%)": 0.57,
-          "Risk(%)": 15.19,
-          "R/R": 0.038,
-          "MDD(%)": -29.38,
-          "N_days": 726
+          "AR(%)": 0.01,
+          "Risk(%)": 15.21,
+          "R/R": 0.001,
+          "MDD(%)": -30.17,
+          "N_days": 727
         }
       ]
     },
     "cost_breakdown": {
       "commission_total": 0.0,
-      "slippage_total": 1.4310000000000005,
+      "slippage_total": 1.4330000000000003,
       "borrow_total": 0.0,
       "tax_total": 0.0712119141261929
     },
@@ -919,7 +919,8 @@
       "2026-11-18",
       "2026-11-20",
       "2026-11-25",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01"
     ],
     "returns": [
       0.0253331485,
@@ -1647,7 +1648,8 @@
       -0.0114461419,
       -0.0329530989,
       0.0110363442,
-      -0.0057944001
+      -0.0057944001,
+      -0.0162398569
     ],
     "compound_capital_yen": [
       1025333.15,
@@ -2375,7 +2377,8 @@
       1011623.78,
       978287.64,
       989084.36,
-      983353.21
+      983353.21,
+      967383.7
     ],
     "fixed_capital_yen": [
       1025333.15,
@@ -3103,14 +3106,15 @@
       1044190.39,
       1011237.29,
       1022273.64,
-      1016479.24
+      1016479.24,
+      1000239.38
     ],
     "summary": {
-      "periods": 726,
-      "compound_final_yen": 983353.21,
-      "fixed_final_yen": 1016479.24,
-      "compound_max_drawdown_pct": -29.3819,
-      "fixed_max_drawdown_pct": -24.7137
+      "periods": 727,
+      "compound_final_yen": 967383.7,
+      "fixed_final_yen": 1000239.38,
+      "compound_max_drawdown_pct": -30.169,
+      "fixed_max_drawdown_pct": -25.5325
     },
     "fixed_model_note": "Each period applies the return to a constant notional; funding constraints are not modeled."
   },
@@ -3127,120 +3131,202 @@
     "execution_target_jp_date": "2026-12-03",
     "execution_target_jp_date_source": "jpx_calendar",
     "operation_mode": "production",
-    "input_snapshot_sha256": "c234b0a726891a694d5c4b5cade8200609db1bafad621e7e13d770d99c89e304",
+    "input_snapshot_sha256": "e7892308bed93b36131f19f43b120f9f982bc37551179cb842fd9cc59ce89e57",
     "rows": [
       {
         "ticker": "1621.T",
         "sector": "医薬品",
-        "signal": 0.12186015643498087,
-        "position": "neutral"
+        "signal": 0.1613279026194691,
+        "position": "LONG"
       },
       {
         "ticker": "1630.T",
         "sector": "小売",
-        "signal": 0.1191190689346929,
-        "position": "neutral"
+        "signal": 0.15851711140126995,
+        "position": "LONG"
       },
       {
         "ticker": "1617.T",
         "sector": "食品",
-        "signal": 0.10983210159382674,
-        "position": "neutral"
+        "signal": 0.14672188007337825,
+        "position": "LONG"
       },
       {
         "ticker": "1627.T",
         "sector": "電力・ガス",
-        "signal": 0.10021105990859512,
-        "position": "neutral"
+        "signal": 0.1295183218598654,
+        "position": "LONG"
       },
       {
         "ticker": "1628.T",
         "sector": "運輸・物流",
-        "signal": 0.019941021042178875,
+        "signal": 0.02745307733080253,
         "position": "neutral"
       },
       {
         "ticker": "1633.T",
         "sector": "不動産",
-        "signal": 0.017912679719775143,
-        "position": "neutral"
-      },
-      {
-        "ticker": "1632.T",
-        "sector": "金融（除く銀行）",
-        "signal": 0.004330032670636141,
+        "signal": 0.025744181836635682,
         "position": "neutral"
       },
       {
         "ticker": "1622.T",
         "sector": "自動車・輸送機",
-        "signal": 0.004238278700907011,
+        "signal": 0.010395883167597875,
+        "position": "neutral"
+      },
+      {
+        "ticker": "1632.T",
+        "sector": "金融（除く銀行）",
+        "signal": 0.006242062066099507,
         "position": "neutral"
       },
       {
         "ticker": "1626.T",
         "sector": "情報通信・サービスその他",
-        "signal": -0.0037026301798774586,
+        "signal": -0.002588493504638134,
         "position": "neutral"
       },
       {
         "ticker": "1620.T",
         "sector": "素材・化学",
-        "signal": -0.010366728803484104,
+        "signal": -0.013709303733233424,
         "position": "neutral"
       },
       {
         "ticker": "1619.T",
         "sector": "建設・資材",
-        "signal": -0.014938108930440536,
+        "signal": -0.019812433464780538,
         "position": "neutral"
       },
       {
         "ticker": "1624.T",
         "sector": "機械",
-        "signal": -0.023184900874920422,
+        "signal": -0.03230292131534224,
         "position": "neutral"
       },
       {
         "ticker": "1623.T",
         "sector": "鉄鋼・非鉄",
-        "signal": -0.026930488711294248,
+        "signal": -0.037340937648401185,
         "position": "neutral"
       },
       {
         "ticker": "1629.T",
         "sector": "商社・卸売",
-        "signal": -0.09076841609387906,
-        "position": "neutral"
+        "signal": -0.12090646733211446,
+        "position": "SHORT"
       },
       {
         "ticker": "1618.T",
         "sector": "エネルギー資源",
-        "signal": -0.09826121444650893,
-        "position": "neutral"
+        "signal": -0.13302067688445632,
+        "position": "SHORT"
       },
       {
         "ticker": "1631.T",
         "sector": "銀行",
-        "signal": -0.10601607823113593,
-        "position": "neutral"
+        "signal": -0.1413395794129602,
+        "position": "SHORT"
       },
       {
         "ticker": "1625.T",
         "sector": "電機・精密",
-        "signal": -0.12073663161265805,
-        "position": "neutral"
+        "signal": -0.16054570304427257,
+        "position": "SHORT"
       }
     ],
     "execution_plan": {
-      "long": [],
-      "short": [],
-      "n_long": 0,
-      "n_short": 0,
+      "long": [
+        {
+          "ticker": "1621.T",
+          "sector": "医薬品",
+          "weight": 25.0,
+          "latest_price_jpy": 35080,
+          "min_lot": 1,
+          "min_purchase_jpy": 35080,
+          "normalized_lots": 2,
+          "normalized_purchase_jpy": 70160
+        },
+        {
+          "ticker": "1630.T",
+          "sector": "小売",
+          "weight": 25.0,
+          "latest_price_jpy": 41510,
+          "min_lot": 1,
+          "min_purchase_jpy": 41510,
+          "normalized_lots": 1,
+          "normalized_purchase_jpy": 41510
+        },
+        {
+          "ticker": "1617.T",
+          "sector": "食品",
+          "weight": 25.0,
+          "latest_price_jpy": 47800,
+          "min_lot": 1,
+          "min_purchase_jpy": 47800,
+          "normalized_lots": 1,
+          "normalized_purchase_jpy": 47800
+        },
+        {
+          "ticker": "1627.T",
+          "sector": "電力・ガス",
+          "weight": 25.0,
+          "latest_price_jpy": 12420,
+          "min_lot": 1,
+          "min_purchase_jpy": 12420,
+          "normalized_lots": 5,
+          "normalized_purchase_jpy": 62100
+        }
+      ],
+      "short": [
+        {
+          "ticker": "1629.T",
+          "sector": "商社・卸売",
+          "weight": 25.0,
+          "latest_price_jpy": 276,
+          "min_lot": 10,
+          "min_purchase_jpy": 2756,
+          "normalized_lots": 210,
+          "normalized_purchase_jpy": 57960
+        },
+        {
+          "ticker": "1618.T",
+          "sector": "エネルギー資源",
+          "weight": 25.0,
+          "latest_price_jpy": 32140,
+          "min_lot": 1,
+          "min_purchase_jpy": 32140,
+          "normalized_lots": 2,
+          "normalized_purchase_jpy": 64280
+        },
+        {
+          "ticker": "1631.T",
+          "sector": "銀行",
+          "weight": 25.0,
+          "latest_price_jpy": 37770,
+          "min_lot": 1,
+          "min_purchase_jpy": 37770,
+          "normalized_lots": 2,
+          "normalized_purchase_jpy": 75540
+        },
+        {
+          "ticker": "1625.T",
+          "sector": "電機・精密",
+          "weight": 25.0,
+          "latest_price_jpy": 57490,
+          "min_lot": 1,
+          "min_purchase_jpy": 57490,
+          "normalized_lots": 1,
+          "normalized_purchase_jpy": 57490
+        }
+      ],
+      "n_long": 4,
+      "n_short": 4,
       "candidate_long_count": 4,
       "candidate_short_count": 4,
-      "adopted_long_count": 0,
-      "adopted_short_count": 0,
+      "adopted_long_count": 4,
+      "adopted_short_count": 4,
       "excluded_long": [],
       "excluded_short": [],
       "min_long_signal": 0.0,
@@ -3258,8 +3344,8 @@
       "dropped_us_tickers": [],
       "dropped_jp_tickers": [],
       "effective_start": "2018-07-03",
-      "effective_end": "2026-12-01",
-      "joint_rows": 1979,
+      "effective_end": "2026-12-02",
+      "joint_rows": 1983,
       "effective_window_days": 60,
       "usable_us_tickers": 11,
       "usable_jp_tickers": 17,
@@ -3268,94 +3354,40 @@
       "cache_price_mode": "adjusted",
       "cache_isolated_by_price_mode": true,
       "reference_date": "2026-12-02 00:00:00",
-      "freshness_ok": false,
+      "freshness_ok": true,
       "required_jp_date": "2026-12-02",
       "jp_calendar_verified": true,
       "latest_us_date": "2026-12-02",
-      "latest_jp_date": "2026-12-01",
-      "stale_tickers": [
-        "1617.T",
-        "1618.T",
-        "1619.T",
-        "1620.T",
-        "1621.T",
-        "1622.T",
-        "1623.T",
-        "1624.T",
-        "1625.T",
-        "1626.T",
-        "1627.T",
-        "1628.T",
-        "1629.T",
-        "1630.T",
-        "1631.T",
-        "1632.T",
-        "1633.T"
-      ],
+      "latest_jp_date": "2026-12-02",
+      "stale_tickers": [],
       "missing_tickers": []
     },
     "freshness": {
       "price_mode": "adjusted",
-      "freshness_ok": false,
+      "freshness_ok": true,
       "required_jp_date": "2026-12-02",
       "jp_calendar_verified": true,
       "latest_us_date": "2026-12-02",
-      "latest_jp_date": "2026-12-01",
-      "stale_tickers": [
-        "1617.T",
-        "1618.T",
-        "1619.T",
-        "1620.T",
-        "1621.T",
-        "1622.T",
-        "1623.T",
-        "1624.T",
-        "1625.T",
-        "1626.T",
-        "1627.T",
-        "1628.T",
-        "1629.T",
-        "1630.T",
-        "1631.T",
-        "1632.T",
-        "1633.T"
-      ],
+      "latest_jp_date": "2026-12-02",
+      "stale_tickers": [],
       "missing_tickers": []
     },
     "cache_summary": {
       "price_mode": "adjusted",
-      "cache_rows_for_mode": 113827,
+      "cache_rows_for_mode": 113844,
       "us_latest_min": "2026-12-02",
       "us_latest_max": "2026-12-02",
-      "jp_latest_min": "2026-12-01",
-      "jp_latest_max": "2026-12-01",
+      "jp_latest_min": "2026-12-02",
+      "jp_latest_max": "2026-12-02",
       "latest_dates_aligned": true,
       "missing_tickers": [],
-      "stale_tickers": [
-        "1617.T",
-        "1618.T",
-        "1619.T",
-        "1620.T",
-        "1621.T",
-        "1622.T",
-        "1623.T",
-        "1624.T",
-        "1625.T",
-        "1626.T",
-        "1627.T",
-        "1628.T",
-        "1629.T",
-        "1630.T",
-        "1631.T",
-        "1632.T",
-        "1633.T"
-      ],
-      "daily_signal_ready": false
+      "stale_tickers": [],
+      "daily_signal_ready": true
     },
     "execution_checks": [
       {
-        "level": "warn",
-        "message": "データ新鮮度: Warning (US最新=2026-12-02, JP最新=2026-12-01)"
+        "level": "ok",
+        "message": "データ新鮮度: OK (US最新=2026-12-02, JP最新=2026-12-02)"
       },
       {
         "level": "ok",
@@ -3363,24 +3395,28 @@
       },
       {
         "level": "ok",
-        "message": "LONG/SHORT 件数: 0 / 0（quantile候補: 4 / 4）"
+        "message": "LONG/SHORT 件数: 4 / 4（quantile候補: 4 / 4）"
       },
       {
         "level": "ok",
         "message": "signal閾値: LONG>=0.0, SHORT<=0.0"
       },
       {
-        "level": "ok",
+        "level": "warn",
         "message": "SHORT には制度信用または貸株対応が必要"
       },
       {
         "level": "ok",
         "message": "価格基準: adjusted（寄付き成行 / 引け成行 前提）"
+      },
+      {
+        "level": "warn",
+        "message": "局面注意: sideways × high_vol（現行方向の信頼性低下に注意）"
       }
     ],
-    "trade_signal_strength": 0.0,
-    "tradeable": false,
-    "trade_block_reason": "strategy_rule_skip",
+    "trade_signal_strength": 0.287974,
+    "tradeable": true,
+    "trade_block_reason": null,
     "calendar_warning": false,
     "min_signal_spread_used": 0.0,
     "min_long_signal": 0.0,
@@ -3389,53 +3425,53 @@
     "min_adopted_short_count": 1,
     "candidate_long_count": 4,
     "candidate_short_count": 4,
-    "adopted_long_count": 0,
-    "adopted_short_count": 0,
+    "adopted_long_count": 4,
+    "adopted_short_count": 4,
     "pre_rule_adopted_long_count": 4,
     "pre_rule_adopted_short_count": 4,
-    "post_rule_adopted_long_count": 0,
-    "post_rule_adopted_short_count": 0,
+    "post_rule_adopted_long_count": 4,
+    "post_rule_adopted_short_count": 4,
     "excluded_long": [],
     "excluded_short": [],
     "candidate_signal_stats": {
-      "signal_max": 0.12186,
-      "signal_min": -0.120737,
-      "signal_p25": -0.02693,
-      "signal_p50": -0.003703,
-      "signal_p75": 0.019941,
+      "signal_max": 0.161328,
+      "signal_min": -0.160546,
+      "signal_p25": -0.037341,
+      "signal_p50": -0.002588,
+      "signal_p75": 0.027453,
       "long_threshold": 0.0,
       "short_threshold": 0.0,
       "top_long_candidates": [
         {
           "ticker": "1621.T",
           "sector": "医薬品",
-          "signal": 0.12186,
+          "signal": 0.161328,
           "threshold": 0.0,
-          "gap_to_threshold": 0.12186,
+          "gap_to_threshold": 0.161328,
           "passes": true
         },
         {
           "ticker": "1630.T",
           "sector": "小売",
-          "signal": 0.119119,
+          "signal": 0.158517,
           "threshold": 0.0,
-          "gap_to_threshold": 0.119119,
+          "gap_to_threshold": 0.158517,
           "passes": true
         },
         {
           "ticker": "1617.T",
           "sector": "食品",
-          "signal": 0.109832,
+          "signal": 0.146722,
           "threshold": 0.0,
-          "gap_to_threshold": 0.109832,
+          "gap_to_threshold": 0.146722,
           "passes": true
         },
         {
           "ticker": "1627.T",
           "sector": "電力・ガス",
-          "signal": 0.100211,
+          "signal": 0.129518,
           "threshold": 0.0,
-          "gap_to_threshold": 0.100211,
+          "gap_to_threshold": 0.129518,
           "passes": true
         }
       ],
@@ -3443,56 +3479,58 @@
         {
           "ticker": "1625.T",
           "sector": "電機・精密",
-          "signal": -0.120737,
+          "signal": -0.160546,
           "threshold": 0.0,
-          "gap_to_threshold": 0.120737,
+          "gap_to_threshold": 0.160546,
           "passes": true
         },
         {
           "ticker": "1631.T",
           "sector": "銀行",
-          "signal": -0.106016,
+          "signal": -0.14134,
           "threshold": 0.0,
-          "gap_to_threshold": 0.106016,
+          "gap_to_threshold": 0.14134,
           "passes": true
         },
         {
           "ticker": "1618.T",
           "sector": "エネルギー資源",
-          "signal": -0.098261,
+          "signal": -0.133021,
           "threshold": 0.0,
-          "gap_to_threshold": 0.098261,
+          "gap_to_threshold": 0.133021,
           "passes": true
         },
         {
           "ticker": "1629.T",
           "sector": "商社・卸売",
-          "signal": -0.090768,
+          "signal": -0.120906,
           "threshold": 0.0,
-          "gap_to_threshold": 0.090768,
+          "gap_to_threshold": 0.120906,
           "passes": true
         }
       ],
-      "long_threshold_gap_max": 0.12186,
-      "short_threshold_gap_max": 0.120737,
-      "candidate_signal_strength": 0.216701
+      "long_threshold_gap_max": 0.161328,
+      "short_threshold_gap_max": 0.160546,
+      "candidate_signal_strength": 0.287974
     },
     "threshold_long_used": 0.0,
     "threshold_short_used": 0.0,
     "adaptive_threshold_active": false,
-    "candidate_signal_strength": 0.216701,
-    "adopted_signal_strength": 0.216701,
-    "threshold_gap_long_max": 0.12186,
-    "threshold_gap_short_max": 0.120737,
-    "no_trade_classification": "strategy_rule_skip_with_candidates",
+    "candidate_signal_strength": 0.287974,
+    "adopted_signal_strength": 0.287974,
+    "threshold_gap_long_max": 0.161328,
+    "threshold_gap_short_max": 0.160546,
+    "no_trade_classification": null,
     "signal_no_trade_classification": null,
     "strategy_rule_skip_has_candidates": true,
-    "trend_regime": "nan",
-    "vol_regime": "nan",
+    "trend_regime": "sideways",
+    "vol_regime": "high_vol",
     "rotation_regime": "mid_rotation",
-    "regime_warning": false,
-    "regime_warning_reason": [],
-    "regime_warning_message": "通常局面",
+    "regime_warning": true,
+    "regime_warning_reason": [
+      "high_vol"
+    ],
+    "regime_warning_message": "注意: high_vol 局面では方向判定が不安定になりやすい",
     "actions_data_available": true,
     "adjusted_series_verified": false,
     "adjusted_series_warning": "adjusted verification failed: missing_date_range",
@@ -3518,14 +3556,14 @@
       "matched_filter": "abs_open_gap <= 1.5%",
       "matched_override": null
     },
-    "selected_strategy": "skip",
+    "selected_strategy": "curr_oc",
     "strategy_context": {
       "open_gap": null,
       "long_gap": null,
       "short_gap": null,
-      "candidate_signal_strength": 0.216701,
-      "trend_regime": "nan",
-      "vol_regime": "nan",
+      "candidate_signal_strength": 0.287974,
+      "trend_regime": "sideways",
+      "vol_regime": "high_vol",
       "rotation_regime": "mid_rotation"
     },
     "shadow_decisions": {
@@ -3552,25 +3590,25 @@
         "matched_override": null
       },
       "rule_13": {
-        "selected_strategy": "skip",
+        "selected_strategy": "gap_ovht_oc",
         "rule_id": "rule_13",
         "rule_name_ja": "GapOvht + 高ボラ/強rotation限定 + SHORT過熱時SHORT単独",
-        "action": "skip",
-        "reason_ja": "high_vol でも strong_rotation でもないため見送り",
+        "action": "execute",
+        "reason_ja": "動きのある相場でSHORT過熱なし、GapOvht除外OCを実行",
         "default_strategy": "gap_ovht_oc",
         "override_strategy": null,
-        "matched_filter": "vol_regime == high_vol or rotation_regime == strong_rotation",
+        "matched_filter": null,
         "matched_override": null
       },
       "rule_87": {
-        "selected_strategy": "skip",
+        "selected_strategy": "gap_ovht_oc",
         "rule_id": "rule_87",
         "rule_name_ja": "GapOvht + 高ボラ/強rotation限定 + SHORT過熱時LGap切替",
-        "action": "skip",
-        "reason_ja": "high_vol でも strong_rotation でもないため見送り",
+        "action": "execute",
+        "reason_ja": "動きのある相場でSHORT過熱なし、GapOvht除外OCを実行",
         "default_strategy": "gap_ovht_oc",
         "override_strategy": null,
-        "matched_filter": "vol_regime == high_vol or rotation_regime == strong_rotation",
+        "matched_filter": null,
         "matched_override": null
       },
       "rule_1357": {
@@ -3604,97 +3642,119 @@
       "price_raw": {
         "name": "price_raw",
         "status": "ok",
-        "updated_at": 1796228777.5399096
+        "updated_at": 1796252406.103432
       },
       "price_adjusted": {
         "name": "price_adjusted",
         "status": "ok",
-        "updated_at": 1796228780.656879
+        "updated_at": 1796252409.162334
       },
       "factors": {
         "name": "factors",
         "status": "ok",
-        "updated_at": 1796228781.848781
+        "updated_at": 1796252412.6963577
       },
       "actions": {
         "name": "actions",
         "status": "ok",
-        "updated_at": 1796228796.802038
+        "updated_at": 1796252434.719744
       },
       "data_status_refresh": {
         "name": "data_status_refresh",
         "status": "ok",
-        "updated_at": 1796228796.849063
+        "updated_at": 1796252434.7986076
       }
     }
   },
   "history_entry": {
-    "dedupe_key": "{\"signalDate\":\"2026-12-02 00:00:00\",\"execJpDate\":\"2026-12-03\",\"tradeable\":false,\"longTickers\":[],\"shortTickers\":[]}",
+    "dedupe_key": "{\"signalDate\":\"2026-12-02 00:00:00\",\"execJpDate\":\"2026-12-03\",\"tradeable\":true,\"longTickers\":[\"1617.T\",\"1621.T\",\"1627.T\",\"1630.T\"],\"shortTickers\":[\"1618.T\",\"1625.T\",\"1629.T\",\"1631.T\"]}",
     "cached_date": "2026-12-03",
     "signal_date": "2026-12-02 00:00:00",
     "exec_jp_date": "2026-12-03",
-    "recorded_at": "2026/12/03 01:27:07",
-    "recorded_at_utc": "2026-12-02T16:27:07.604280+00:00",
+    "recorded_at": "2026/12/03 08:01:53",
+    "recorded_at_utc": "2026-12-02T23:01:53.943740+00:00",
     "operation_mode": "production",
     "exec_jp_date_source": "jpx_calendar",
-    "tradeable": false,
-    "trade_block_reason": "strategy_rule_skip",
-    "trade_signal_strength": 0.0,
+    "tradeable": true,
+    "trade_block_reason": null,
+    "trade_signal_strength": 0.287974,
     "min_signal_spread_used": 0.0,
-    "n_long": 0,
-    "n_short": 0,
-    "long_tickers": [],
-    "long_sectors": [],
-    "short_tickers": [],
-    "short_sectors": [],
+    "n_long": 4,
+    "n_short": 4,
+    "long_tickers": [
+      "1617.T",
+      "1621.T",
+      "1627.T",
+      "1630.T"
+    ],
+    "long_sectors": [
+      "医薬品",
+      "小売",
+      "食品",
+      "電力・ガス"
+    ],
+    "short_tickers": [
+      "1618.T",
+      "1625.T",
+      "1629.T",
+      "1631.T"
+    ],
+    "short_sectors": [
+      "商社・卸売",
+      "エネルギー資源",
+      "銀行",
+      "電機・精密"
+    ],
     "usable_us": 11,
     "usable_jp": 17,
-    "freshness_ok": false,
+    "freshness_ok": true,
     "latest_dates_aligned": true,
-    "trend_regime": "nan",
-    "vol_regime": "nan",
+    "trend_regime": "sideways",
+    "vol_regime": "high_vol",
     "rotation_regime": "mid_rotation",
-    "regime_warning": false,
-    "regime_warning_reason": [],
+    "regime_warning": true,
+    "regime_warning_reason": [
+      "high_vol"
+    ],
     "candidate_signal_stats": {
-      "signal_max": 0.12186,
-      "signal_min": -0.120737,
-      "signal_p25": -0.02693,
-      "signal_p50": -0.003703,
-      "signal_p75": 0.019941,
+      "signal_max": 0.161328,
+      "signal_min": -0.160546,
+      "signal_p25": -0.037341,
+      "signal_p50": -0.002588,
+      "signal_p75": 0.027453,
       "long_threshold": 0.0,
       "short_threshold": 0.0,
       "top_long_candidates": [
         {
           "ticker": "1621.T",
           "sector": "医薬品",
-          "signal": 0.12186,
+          "signal": 0.161328,
           "threshold": 0.0,
-          "gap_to_threshold": 0.12186,
+          "gap_to_threshold": 0.161328,
           "passes": true
         },
         {
           "ticker": "1630.T",
           "sector": "小売",
-          "signal": 0.119119,
+          "signal": 0.158517,
           "threshold": 0.0,
-          "gap_to_threshold": 0.119119,
+          "gap_to_threshold": 0.158517,
           "passes": true
         },
         {
           "ticker": "1617.T",
           "sector": "食品",
-          "signal": 0.109832,
+          "signal": 0.146722,
           "threshold": 0.0,
-          "gap_to_threshold": 0.109832,
+          "gap_to_threshold": 0.146722,
           "passes": true
         },
         {
           "ticker": "1627.T",
           "sector": "電力・ガス",
-          "signal": 0.100211,
+          "signal": 0.129518,
           "threshold": 0.0,
-          "gap_to_threshold": 0.100211,
+          "gap_to_threshold": 0.129518,
           "passes": true
         }
       ],
@@ -3702,41 +3762,41 @@
         {
           "ticker": "1625.T",
           "sector": "電機・精密",
-          "signal": -0.120737,
+          "signal": -0.160546,
           "threshold": 0.0,
-          "gap_to_threshold": 0.120737,
+          "gap_to_threshold": 0.160546,
           "passes": true
         },
         {
           "ticker": "1631.T",
           "sector": "銀行",
-          "signal": -0.106016,
+          "signal": -0.14134,
           "threshold": 0.0,
-          "gap_to_threshold": 0.106016,
+          "gap_to_threshold": 0.14134,
           "passes": true
         },
         {
           "ticker": "1618.T",
           "sector": "エネルギー資源",
-          "signal": -0.098261,
+          "signal": -0.133021,
           "threshold": 0.0,
-          "gap_to_threshold": 0.098261,
+          "gap_to_threshold": 0.133021,
           "passes": true
         },
         {
           "ticker": "1629.T",
           "sector": "商社・卸売",
-          "signal": -0.090768,
+          "signal": -0.120906,
           "threshold": 0.0,
-          "gap_to_threshold": 0.090768,
+          "gap_to_threshold": 0.120906,
           "passes": true
         }
       ],
-      "long_threshold_gap_max": 0.12186,
-      "short_threshold_gap_max": 0.120737,
-      "candidate_signal_strength": 0.216701
+      "long_threshold_gap_max": 0.161328,
+      "short_threshold_gap_max": 0.160546,
+      "candidate_signal_strength": 0.287974
     },
-    "no_trade_classification": "strategy_rule_skip_with_candidates",
+    "no_trade_classification": null,
     "strategy_rule_id": "rule_406_no_flip",
     "strategy_rule_name_ja": "GapOvht + 寄りgap制限 + 弱rotation除外（LONG反転なし）",
     "selected_strategy": "skip",
@@ -3750,9 +3810,9 @@
       "open_gap": null,
       "long_gap": null,
       "short_gap": null,
-      "candidate_signal_strength": 0.216701,
-      "trend_regime": "nan",
-      "vol_regime": "nan",
+      "candidate_signal_strength": 0.287974,
+      "trend_regime": "sideways",
+      "vol_regime": "high_vol",
       "rotation_regime": "mid_rotation"
     },
     "shadow_decisions": {
@@ -3779,25 +3839,25 @@
         "matched_override": null
       },
       "rule_13": {
-        "selected_strategy": "skip",
+        "selected_strategy": "gap_ovht_oc",
         "rule_id": "rule_13",
         "rule_name_ja": "GapOvht + 高ボラ/強rotation限定 + SHORT過熱時SHORT単独",
-        "action": "skip",
-        "reason_ja": "high_vol でも strong_rotation でもないため見送り",
+        "action": "execute",
+        "reason_ja": "動きのある相場でSHORT過熱なし、GapOvht除外OCを実行",
         "default_strategy": "gap_ovht_oc",
         "override_strategy": null,
-        "matched_filter": "vol_regime == high_vol or rotation_regime == strong_rotation",
+        "matched_filter": null,
         "matched_override": null
       },
       "rule_87": {
-        "selected_strategy": "skip",
+        "selected_strategy": "gap_ovht_oc",
         "rule_id": "rule_87",
         "rule_name_ja": "GapOvht + 高ボラ/強rotation限定 + SHORT過熱時LGap切替",
-        "action": "skip",
-        "reason_ja": "high_vol でも strong_rotation でもないため見送り",
+        "action": "execute",
+        "reason_ja": "動きのある相場でSHORT過熱なし、GapOvht除外OCを実行",
         "default_strategy": "gap_ovht_oc",
         "override_strategy": null,
-        "matched_filter": "vol_regime == high_vol or rotation_regime == strong_rotation",
+        "matched_filter": null,
         "matched_override": null
       },
       "rule_1357": {
@@ -3825,7 +3885,7 @@
     },
     "order_json": null
   },
-  "slack_fallback_text": "*JUSLAG 朝次実行完了* (2026-12-03 01:26 JST)\n\n*実運用の判定先*\n  当日の手動戦略preflightと照合結果を確認。以下の研究判定は代用しない。\n  戦略: pca_sub_long_5d_manual_v2 / 寄成発注期限: 08:55 JST\n  朝の入力判定に当日open_gapは不要。発注承認・執行状態はこの通知では判定しない。\n\n*研究比較バックテスト（保存設定）*\n  Judge: 33点 / reject  |  Net After AR: -43.51%  |  R/R: -3.171  |  MDD: -88.01%\n\n*研究用日次判定* (執行日: 2026-12-03  |  US参照: 2026-12-02)\n  ⏸ 見送り — strategy_rule_skip\n  LONG:  なし\n  SHORT: なし\n  Regime: nan / nan / rotation=mid_rotation\n  見送り理由: 戦略ルール見送り（候補あり）\n  ルール: GapOvht + 寄りgap制限 + 弱rotation除外（LONG反転なし）  フィルタ: abs_open_gap <= 1.5%\n  理由: 寄りgapが1.5%を超える、または欠損のため見送り\n  元シグナル: LONG 4件 / SHORT 4件  →  最終実行: LONG 0件 / SHORT 0件\n  open_gap: 欠損  rotation: mid_rotation\n\n*シグナル詳細*  候補強度: 0.2167  採用強度: 0.2167\n```\nLONG候補上位（閾値: ≥0.0）\n✅ 1. 1621.T  医薬品  +0.1219  差:+0.1219\n✅ 2. 1630.T  小売  +0.1191  差:+0.1191\n✅ 3. 1617.T  食品  +0.1098  差:+0.1098\n✅ 4. 1627.T  電力・ガス  +0.1002  差:+0.1002\n最大LONG +0.1219 — 閾値まで +0.1219\n\nSHORT候補下位（閾値: ≤0.0）\n✅ 1. 1625.T  電機・精密  -0.1207  差:+0.1207\n✅ 2. 1631.T  銀行  -0.1060  差:+0.1060\n✅ 3. 1618.T  エネルギー資源  -0.0983  差:+0.0983\n✅ 4. 1629.T  商社・卸売  -0.0908  差:+0.0908\n最小SHORT -0.1207 — 閾値まで +0.1207\n\n全17銘柄: 最大 +0.1219 / 中央値 -0.0037 / 最小 -0.1207\n```",
+  "slack_fallback_text": "*JUSLAG 朝次実行完了* (2026-12-03 08:00 JST)\n\n*運用判断（当日preflight）*\n  この通知では当日preflightの状態は未確認。\n  当日の運用戦略preflightと照合結果を確認。以下の比較ライン判定は代用しない。\n  戦略: pca_sub_long_5d_manual_v2 / 寄成発注期限: 08:55 JST\n  朝の入力判定に当日open_gapは不要。発注承認・執行状態はこの通知では判定しない。\n\n*比較ラインのバックテスト（保存設定）*\n  Judge: 33点 / reject  |  Net After AR: -44.13%  |  R/R: -3.203  |  MDD: -88.01%\n\n*日次比較ライン判定* (執行日: 2026-12-03  |  US参照: 2026-12-02)\n  ✅ 売買あり\n  LONG:  医薬品, 小売, 食品, 電力・ガス\n  SHORT: 商社・卸売, エネルギー資源, 銀行, 電機・精密\n  Regime: sideways / high_vol / rotation=mid_rotation  ⚠️ ['high_vol']\n\n*シグナル詳細*  候補強度: 0.2880  採用強度: 0.2880\n```\nLONG候補上位（閾値: ≥0.0）\n✅ 1. 1621.T  医薬品  +0.1613  差:+0.1613\n✅ 2. 1630.T  小売  +0.1585  差:+0.1585\n✅ 3. 1617.T  食品  +0.1467  差:+0.1467\n✅ 4. 1627.T  電力・ガス  +0.1295  差:+0.1295\n最大LONG +0.1613 — 閾値まで +0.1613\n\nSHORT候補下位（閾値: ≤0.0）\n✅ 1. 1625.T  電機・精密  -0.1605  差:+0.1605\n✅ 2. 1631.T  銀行  -0.1413  差:+0.1413\n✅ 3. 1618.T  エネルギー資源  -0.1330  差:+0.1330\n✅ 4. 1629.T  商社・卸売  -0.1209  差:+0.1209\n最小SHORT -0.1605 — 閾値まで +0.1605\n\n全17銘柄: 最大 +0.1613 / 中央値 -0.0026 / 最小 -0.1605\n```",
   "decision_scopes": {
     "operational_manual": {
       "strategy_id": "pca_sub_long_5d_manual_v2",
@@ -3844,16 +3904,16 @@
     "research_daily": {
       "rule_id": "rule_406_no_flip",
       "role": "research_comparison_not_manual_entry_gate",
-      "tradeable": false,
-      "trade_block_reason": "strategy_rule_skip",
+      "tradeable": true,
+      "trade_block_reason": null,
       "open_gap": null
     }
   },
   "backtest_comparison": {
     "current": {
-      "label": "旧日次研究",
+      "label": "旧日次ライン",
       "strategy_name": "PCA SUB + rule_406_no_flip",
-      "note": "保存された研究設定。論文外のメタルールとシグナル閾値を含む。手動5日戦略とは別判定。",
+      "note": "保存された比較設定。論文外のメタルールとシグナル閾値を含む。手動5日戦略とは別判定。",
       "price_mode": "raw",
       "sample_start": "2018-07-01",
       "sample_end": "2026-12-31",
@@ -3865,18 +3925,18 @@
         "overall_decision": "reject"
       },
       "metrics": {
-        "gross_ar_pct": 52.71,
-        "gross_risk_pct": 14.88,
-        "gross_rr": 3.543,
+        "gross_ar_pct": 52.15,
+        "gross_risk_pct": 14.9,
+        "gross_rr": 3.5,
         "gross_mdd_pct": -17.19,
-        "net_pre_tax_ar_pct": 3.04,
-        "net_pre_tax_rr": 0.205,
-        "net_pre_tax_mdd_pct": -28.26,
-        "net_after_tax_ar_pct": 0.57,
-        "net_after_tax_risk_pct": 15.19,
-        "net_after_tax_rr": 0.038,
-        "net_after_tax_mdd_pct": -29.38,
-        "n_days": 726.0,
+        "net_pre_tax_ar_pct": 2.48,
+        "net_pre_tax_rr": 0.166,
+        "net_pre_tax_mdd_pct": -29.06,
+        "net_after_tax_ar_pct": 0.01,
+        "net_after_tax_risk_pct": 15.21,
+        "net_after_tax_rr": 0.001,
+        "net_after_tax_mdd_pct": -30.17,
+        "n_days": 727.0,
         "cost_drag_pct": 49.67,
         "tax_drag_pct": 2.47,
         "profitability_components": {
@@ -3899,7 +3959,7 @@
       },
       "cost_breakdown": {
         "commission_total": 0.0,
-        "slippage_total": 1.4310000000000005,
+        "slippage_total": 1.4330000000000003,
         "borrow_total": 0.0,
         "tax_total": 0.0712119141261929
       }
@@ -3919,18 +3979,18 @@
         "overall_decision": "reject"
       },
       "metrics": {
-        "gross_ar_pct": 8.66,
-        "gross_risk_pct": 13.67,
-        "gross_rr": 0.634,
-        "gross_mdd_pct": -40.73,
-        "net_pre_tax_ar_pct": -41.74,
-        "net_pre_tax_rr": -3.054,
-        "net_pre_tax_mdd_pct": -86.9,
-        "net_after_tax_ar_pct": -41.74,
-        "net_after_tax_risk_pct": 13.67,
-        "net_after_tax_rr": -3.054,
-        "net_after_tax_mdd_pct": -86.9,
-        "n_days": 1148.0,
+        "gross_ar_pct": 6.77,
+        "gross_risk_pct": 13.77,
+        "gross_rr": 0.492,
+        "gross_mdd_pct": -44.0,
+        "net_pre_tax_ar_pct": -43.63,
+        "net_pre_tax_rr": -3.168,
+        "net_pre_tax_mdd_pct": -87.72,
+        "net_after_tax_ar_pct": -43.63,
+        "net_after_tax_risk_pct": 13.77,
+        "net_after_tax_rr": -3.168,
+        "net_after_tax_mdd_pct": -87.72,
+        "n_days": 1152.0,
         "cost_drag_pct": 50.400000000000006,
         "tax_drag_pct": 0.0,
         "profitability_components": {
@@ -3955,7 +4015,7 @@
       },
       "cost_breakdown": {
         "commission_total": 0.0,
-        "slippage_total": 2.2960000000000003,
+        "slippage_total": 2.3040000000000003,
         "borrow_total": 0.0,
         "tax_total": 0.0
       }
