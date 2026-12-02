@@ -64,14 +64,14 @@
   ],
   "preflight": {
     "status": "READY",
-    "checked_at_jst": "2026-12-03T08:15:01.435497+09:00",
+    "checked_at_jst": "2026-12-03T08:42:01.417818+09:00",
     "source_kind": "local",
     "source_ref": "local",
     "source_commit": "a9d73b1a6545ea7214d972a7b8a1b49d17c42d14",
     "source_report": "data/reports/2026-12-03.json",
-    "source_report_sha256": "eea4c1d80ae64c3dcebe09991db78cffff6f9b6b5d43ff02fe13f2ad8addd162",
+    "source_report_sha256": "d13f34a4d49be73fc9b595ca19ade25f03237ab22cbcb329ef74eb6b102ba172",
     "source_prices_sha256": null,
-    "source_report_generated_at_utc": "2026-12-02T23:01:53.944966+00:00"
+    "source_report_generated_at_utc": "2026-12-02T23:41:51.045721+00:00"
   },
-  "sheet_sha256": "fea35a17c2a345367920a9a559b6bd8c227c81901938e58439d8ec326762c41f"
+  "sheet_sha256": "cc3af09f1d5c2c81a54e9fe84b6dcc7cf6488e1ca77d9cc3ff729585ea952836"
 }
