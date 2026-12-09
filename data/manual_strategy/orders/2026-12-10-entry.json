@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "strategy_id": "pca_sub_long_5d_manual_v2",
+  "as_of": "2026-12-10",
+  "action": "ENTRY",
+  "signal_reference_us_date": "2026-12-09 00:00:00",
+  "entry_date": "2026-12-10",
+  "planned_exit_date": "2026-12-16",
+  "capital_yen": 1000000,
+  "deployment_fraction": 0.9,
+  "entry_order_deadline_jst": "08:55",
+  "exit_order_deadline_jst": "15:20",
+  "orders": [
+    {
+      "stock_code": "1625",
+      "ticker": "1625.T",
+      "sector": "電機・精密",
+      "signal": 0.17623244912417962,
+      "quantity": 3,
+      "sizing_price_yen": 56930.0,
+      "estimated_notional_yen": 170790,
+      "order_kind": "genbutsu_buy",
+      "condition": "寄成"
+    },
+    {
+      "stock_code": "1631",
+      "ticker": "1631.T",
+      "sector": "銀行",
+      "signal": 0.15491615573026132,
+      "quantity": 6,
+      "sizing_price_yen": 36160.0,
+      "estimated_notional_yen": 216960,
+      "order_kind": "genbutsu_buy",
+      "condition": "寄成"
+    },
+    {
+      "stock_code": "1618",
+      "ticker": "1618.T",
+      "sector": "エネルギー資源",
+      "signal": 0.15052995477263753,
+      "quantity": 7,
+      "sizing_price_yen": 31010.0,
+      "estimated_notional_yen": 217070,
+      "order_kind": "genbutsu_buy",
+      "condition": "寄成"
+    },
+    {
+      "stock_code": "1629",
+      "ticker": "1629.T",
+      "sector": "商社・卸売",
+      "signal": 0.13366816695350933,
+      "quantity": 820,
+      "sizing_price_yen": 271.6000061035156,
+      "estimated_notional_yen": 222712,
+      "order_kind": "genbutsu_buy",
+      "condition": "寄成"
+    }
+  ],
+  "manual_checks": [
+    "SBI画面で銘柄・数量・寄成を照合",
+    "全注文の受付番号と受付時刻を保存",
+    "約定後に実数量・価格を台帳へ記録",
+    "planned_exit_dateの引成注文を機械が準備し、本人承認後に送信・照合"
+  ],
+  "preflight": {
+    "status": "READY",
+    "checked_at_jst": "2026-12-10T08:15:07.585589+09:00",
+    "source_kind": "local",
+    "source_ref": "local",
+    "source_commit": "a9d73b1a6545ea7214d972a7b8a1b49d17c42d14",
+    "source_report": "data/reports/2026-12-10.json",
+    "source_report_sha256": "ca9143bb9fdb4988c70787c63495dd6c811dbbb670704f862938ce86cfb5e026",
+    "source_prices_sha256": null,
+    "source_report_generated_at_utc": "2026-12-09T23:02:02.444483+00:00"
+  },
+  "sheet_sha256": "4969371b662afbca543d3063127ba969ecd1d006ca84b8d943cf1aaa1c08d3b7"
+}
