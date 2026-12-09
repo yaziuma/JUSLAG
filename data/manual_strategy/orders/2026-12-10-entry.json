@@ -64,14 +64,14 @@
   ],
   "preflight": {
     "status": "READY",
-    "checked_at_jst": "2026-12-10T08:15:07.585589+09:00",
-    "source_kind": "local",
+    "checked_at_jst": "2026-12-10T08:42:01.704764+09:00",
+    "source_kind": "local_signal",
     "source_ref": "local",
     "source_commit": "a9d73b1a6545ea7214d972a7b8a1b49d17c42d14",
-    "source_report": "data/reports/2026-12-10.json",
-    "source_report_sha256": "ca9143bb9fdb4988c70787c63495dd6c811dbbb670704f862938ce86cfb5e026",
-    "source_prices_sha256": null,
-    "source_report_generated_at_utc": "2026-12-09T23:02:02.444483+00:00"
+    "source_report": "data/manual_strategy/signals/2026-12-10.json",
+    "source_report_sha256": "6a6ae4837e231be35a2ad7b7bbb1f6880d6848b413e86e33a722526904abeba3",
+    "source_prices_sha256": "59af00b20c8a8336677547dad700ed624c7a35093c25b3c89f1a41729f58e259",
+    "source_report_generated_at_utc": "2026-12-09T23:40:25.013627+00:00"
   },
-  "sheet_sha256": "4969371b662afbca543d3063127ba969ecd1d006ca84b8d943cf1aaa1c08d3b7"
+  "sheet_sha256": "be1afe3e2412a326afdbf0693f0b6cc29fbdd921a91339c5cc7b2e2c7cf8bf63"
 }
