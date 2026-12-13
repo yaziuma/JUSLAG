@@ -64,14 +64,14 @@
   ],
   "preflight": {
     "status": "READY",
-    "checked_at_jst": "2026-12-14T08:15:03.371874+09:00",
-    "source_kind": "local",
+    "checked_at_jst": "2026-12-14T08:42:02.817918+09:00",
+    "source_kind": "local_signal",
     "source_ref": "local",
     "source_commit": "a9d73b1a6545ea7214d972a7b8a1b49d17c42d14",
-    "source_report": "data/reports/2026-12-14.json",
-    "source_report_sha256": "08e85090d9d2af119d3ea2cd57995eb6d9f519c10dc9e0b82e19cbaa8e05a238",
-    "source_prices_sha256": null,
-    "source_report_generated_at_utc": "2026-12-13T23:02:15.484246+00:00"
+    "source_report": "data/manual_strategy/signals/2026-12-14.json",
+    "source_report_sha256": "17ca79616664bd5d7e8a12b6eb9c9fccc716580142d1f388773f4f16a5d959e7",
+    "source_prices_sha256": "a657b8b56bf431ffd2306f8ed36a12439ecaac6ef4432a99abb57ad0e8d5dbb8",
+    "source_report_generated_at_utc": "2026-12-13T23:40:21.154414+00:00"
   },
-  "sheet_sha256": "a0de84bbc3d23b1cddd92c040ee62ca354a07afc0b9b6a183ea841667671d1b4"
+  "sheet_sha256": "7edd5dcc7a1a263fe2f6a157d423b3a04e000488951f60b756d80bcf83d97bf3"
 }
