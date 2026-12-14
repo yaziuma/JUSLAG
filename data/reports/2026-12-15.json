@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "date": "2026-12-15",
-  "generated_at_utc": "2026-12-14T23:01:57.548250+00:00",
+  "generated_at_utc": "2026-12-14T23:42:01.239011+00:00",
   "run_provenance": {
-    "run_started_at_utc": "2026-12-14T23:00:03.270571+00:00",
-    "analysis_as_of_jst": "2026-12-15T08:00:03.270571+09:00",
+    "run_started_at_utc": "2026-12-14T23:40:02.957973+00:00",
+    "analysis_as_of_jst": "2026-12-15T08:40:02.957973+09:00",
     "target_date": "2026-12-15",
     "run_kind": "live_date",
     "input_snapshot_sha256": "b18daa10e2c2652f6db39157444322074a9a4354e49551cea78ad37e5f728bf5",
@@ -3658,27 +3658,27 @@
       "price_raw": {
         "name": "price_raw",
         "status": "ok",
-        "updated_at": 1797289207.9695604
+        "updated_at": 1797291607.5091753
       },
       "price_adjusted": {
         "name": "price_adjusted",
         "status": "ok",
-        "updated_at": 1797289210.8263552
+        "updated_at": 1797291609.7070644
       },
       "factors": {
         "name": "factors",
         "status": "ok",
-        "updated_at": 1797289214.2530434
+        "updated_at": 1797291615.7181098
       },
       "actions": {
         "name": "actions",
         "status": "ok",
-        "updated_at": 1797289236.56311
+        "updated_at": 1797291637.495153
       },
       "data_status_refresh": {
         "name": "data_status_refresh",
         "status": "ok",
-        "updated_at": 1797289236.7882423
+        "updated_at": 1797291637.5730224
       }
     }
   },
@@ -3687,8 +3687,8 @@
     "cached_date": "2026-12-15",
     "signal_date": "2026-12-14 00:00:00",
     "exec_jp_date": "2026-12-15",
-    "recorded_at": "2026/12/15 08:01:57",
-    "recorded_at_utc": "2026-12-14T23:01:57.542707+00:00",
+    "recorded_at": "2026/12/15 08:42:01",
+    "recorded_at_utc": "2026-12-14T23:42:01.234291+00:00",
     "operation_mode": "production",
     "exec_jp_date_source": "jpx_calendar",
     "tradeable": true,
@@ -3901,7 +3901,7 @@
     },
     "order_json": null
   },
-  "slack_fallback_text": "*JUSLAG 朝次実行完了* (2026-12-15 08:00 JST)\n\n*運用判断（当日preflight）*\n  この通知では当日preflightの状態は未確認。\n  当日の運用戦略preflightと照合結果を確認。以下の比較ライン判定は代用しない。\n  戦略: pca_sub_long_5d_manual_v2 / 寄成発注期限: 08:55 JST\n  朝の入力判定に当日open_gapは不要。発注承認・執行状態はこの通知では判定しない。\n\n*比較ラインのバックテスト（保存設定）*\n  Judge: 31点 / reject  |  Net After AR: -46.01%  |  R/R: -3.284  |  MDD: -89.06%\n\n*日次比較ライン判定* (執行日: 2026-12-15  |  US参照: 2026-12-14)\n  ✅ 売買あり\n  LONG:  小売, 医薬品, 食品, 電力・ガス\n  SHORT: 商社・卸売, エネルギー資源, 銀行, 電機・精密\n  Regime: sideways / high_vol / rotation=mid_rotation  ⚠️ ['high_vol']\n\n*シグナル詳細*  候補強度: 0.2549  採用強度: 0.2549\n```\nLONG候補上位（閾値: ≥0.0）\n✅ 1. 1630.T  小売  +0.1437  差:+0.1437\n✅ 2. 1621.T  医薬品  +0.1372  差:+0.1372\n✅ 3. 1617.T  食品  +0.1343  差:+0.1343\n✅ 4. 1627.T  電力・ガス  +0.0992  差:+0.0992\n最大LONG +0.1437 — 閾値まで +0.1437\n\nSHORT候補下位（閾値: ≤0.0）\n✅ 1. 1625.T  電機・精密  -0.1433  差:+0.1433\n✅ 2. 1631.T  銀行  -0.1270  差:+0.1270\n✅ 3. 1618.T  エネルギー資源  -0.1260  差:+0.1260\n✅ 4. 1629.T  商社・卸売  -0.1088  差:+0.1088\n最小SHORT -0.1433 — 閾値まで +0.1433\n\n全17銘柄: 最大 +0.1437 / 中央値 +0.0056 / 最小 -0.1433\n```",
+  "slack_fallback_text": "*JUSLAG 朝次実行完了* (2026-12-15 08:40 JST)\n\n*運用判断（当日preflight）*\n  この通知では当日preflightの状態は未確認。\n  当日の運用戦略preflightと照合結果を確認。以下の比較ライン判定は代用しない。\n  戦略: pca_sub_long_5d_manual_v2 / 寄成発注期限: 08:55 JST\n  朝の入力判定に当日open_gapは不要。発注承認・執行状態はこの通知では判定しない。\n\n*比較ラインのバックテスト（保存設定）*\n  Judge: 31点 / reject  |  Net After AR: -46.01%  |  R/R: -3.284  |  MDD: -89.06%\n\n*日次比較ライン判定* (執行日: 2026-12-15  |  US参照: 2026-12-14)\n  ✅ 売買あり\n  LONG:  小売, 医薬品, 食品, 電力・ガス\n  SHORT: 商社・卸売, エネルギー資源, 銀行, 電機・精密\n  Regime: sideways / high_vol / rotation=mid_rotation  ⚠️ ['high_vol']\n\n*シグナル詳細*  候補強度: 0.2549  採用強度: 0.2549\n```\nLONG候補上位（閾値: ≥0.0）\n✅ 1. 1630.T  小売  +0.1437  差:+0.1437\n✅ 2. 1621.T  医薬品  +0.1372  差:+0.1372\n✅ 3. 1617.T  食品  +0.1343  差:+0.1343\n✅ 4. 1627.T  電力・ガス  +0.0992  差:+0.0992\n最大LONG +0.1437 — 閾値まで +0.1437\n\nSHORT候補下位（閾値: ≤0.0）\n✅ 1. 1625.T  電機・精密  -0.1433  差:+0.1433\n✅ 2. 1631.T  銀行  -0.1270  差:+0.1270\n✅ 3. 1618.T  エネルギー資源  -0.1260  差:+0.1260\n✅ 4. 1629.T  商社・卸売  -0.1088  差:+0.1088\n最小SHORT -0.1433 — 閾値まで +0.1433\n\n全17銘柄: 最大 +0.1437 / 中央値 +0.0056 / 最小 -0.1433\n```",
   "decision_scopes": {
     "operational_manual": {
       "strategy_id": "pca_sub_long_5d_manual_v2",
