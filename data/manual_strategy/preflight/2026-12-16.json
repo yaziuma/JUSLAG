@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "strategy_id": "pca_sub_long_5d_manual_v2",
+  "as_of": "2026-12-16",
+  "checked_at_jst": "2026-12-16T08:15:02.537440+09:00",
+  "status": "READY",
+  "action": "ENTRY",
+  "order_sheet": "data/manual_strategy/orders/2026-12-16-entry.json",
+  "sheet_sha256": "7b7b3e43eb390061250b0d3d9911b4ce55c3b0051cd19fa7a33c59e03e893836",
+  "source_commit": "a9d73b1a6545ea7214d972a7b8a1b49d17c42d14",
+  "source_report": "data/reports/2026-12-16.json",
+  "source_kind": "local",
+  "execution_intent_pending_until_jst": "08:42"
+}

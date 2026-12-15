@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "strategy_id": "pca_sub_long_5d_manual_v2",
+  "as_of": "2026-12-16",
+  "action": "ENTRY",
+  "signal_reference_us_date": "2026-12-15 00:00:00",
+  "entry_date": "2026-12-16",
+  "planned_exit_date": "2026-12-22",
+  "capital_yen": 1000000,
+  "deployment_fraction": 0.9,
+  "entry_order_deadline_jst": "08:55",
+  "exit_order_deadline_jst": "15:20",
+  "orders": [
+    {
+      "stock_code": "1630",
+      "ticker": "1630.T",
+      "sector": "小売",
+      "signal": 0.0742419183991298,
+      "quantity": 5,
+      "sizing_price_yen": 39010.0,
+      "estimated_notional_yen": 195050,
+      "order_kind": "genbutsu_buy",
+      "condition": "寄成"
+    },
+    {
+      "stock_code": "1617",
+      "ticker": "1617.T",
+      "sector": "食品",
+      "signal": 0.06827687623514234,
+      "quantity": 4,
+      "sizing_price_yen": 47660.0,
+      "estimated_notional_yen": 190640,
+      "order_kind": "genbutsu_buy",
+      "condition": "寄成"
+    },
+    {
+      "stock_code": "1621",
+      "ticker": "1621.T",
+      "sector": "医薬品",
+      "signal": 0.06704476545828764,
+      "quantity": 6,
+      "sizing_price_yen": 34160.0,
+      "estimated_notional_yen": 204960,
+      "order_kind": "genbutsu_buy",
+      "condition": "寄成"
+    },
+    {
+      "stock_code": "1627",
+      "ticker": "1627.T",
+      "sector": "電力・ガス",
+      "signal": 0.03411524650112968,
+      "quantity": 18,
+      "sizing_price_yen": 12365.0,
+      "estimated_notional_yen": 222570,
+      "order_kind": "genbutsu_buy",
+      "condition": "寄成"
+    }
+  ],
+  "manual_checks": [
+    "SBI画面で銘柄・数量・寄成を照合",
+    "全注文の受付番号と受付時刻を保存",
+    "約定後に実数量・価格を台帳へ記録",
+    "planned_exit_dateの引成注文を機械が準備し、本人承認後に送信・照合"
+  ],
+  "preflight": {
+    "status": "READY",
+    "checked_at_jst": "2026-12-16T08:15:02.537440+09:00",
+    "source_kind": "local",
+    "source_ref": "local",
+    "source_commit": "a9d73b1a6545ea7214d972a7b8a1b49d17c42d14",
+    "source_report": "data/reports/2026-12-16.json",
+    "source_report_sha256": "74b34d848e6ddcabf9feedcd06f1ccdf32b701ee1abe3a7ac2ddf5f7e9441df0",
+    "source_prices_sha256": null,
+    "source_report_generated_at_utc": "2026-12-15T23:02:00.518339+00:00"
+  },
+  "sheet_sha256": "7b7b3e43eb390061250b0d3d9911b4ce55c3b0051cd19fa7a33c59e03e893836"
+}
