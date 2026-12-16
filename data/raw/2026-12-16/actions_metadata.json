@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T15:08:09.888387+00:00",
+  "updated_at": "2026-12-16T09:21:12.754179+00:00",
   "source": "yfinance",
   "tickers_us": [
     "XLB",
@@ -33,10 +33,8 @@
     "1632.T",
     "1633.T"
   ],
-  "total_actions": 1179,
-  "dividends": 1173,
-  "splits": 6,
-  "errors": [
-    "XLB: Too Many Requests. Rate limited. Try after a while."
-  ]
+  "total_actions": 1291,
+  "dividends": 1284,
+  "splits": 7,
+  "errors": []
 }
