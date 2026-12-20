@@ -2,13 +2,14 @@
   "schema_version": 1,
   "strategy_id": "pca_sub_long_5d_manual_v2",
   "as_of": "2026-12-21",
-  "checked_at_jst": "2026-12-21T08:15:03.457916+09:00",
+  "checked_at_jst": "2026-12-21T08:42:02.257747+09:00",
   "status": "READY",
   "action": "ENTRY",
   "order_sheet": "data/manual_strategy/orders/2026-12-21-entry.json",
-  "sheet_sha256": "a9c6c7b956f2de84266228ae5ca7e48eb243537824dd4f4dd32b6d67e13f9a42",
+  "sheet_sha256": "cd9151ef475eb40497e5925a218d40abcfb5aefba084e14f16f001df82612178",
   "source_commit": "a9d73b1a6545ea7214d972a7b8a1b49d17c42d14",
-  "source_report": "data/reports/2026-12-21.json",
-  "source_kind": "local",
-  "execution_intent_pending_until_jst": "08:42"
+  "source_report": "data/manual_strategy/signals/2026-12-21.json",
+  "source_kind": "local_signal",
+  "execution_intent": "data/manual_strategy/intents/2026-12-21-intent.json",
+  "execution_intent_sha256": "96cecb3b73749cdcbbad57f23a2c417a1679ec9eba804338f89a54d05d320c94"
 }
