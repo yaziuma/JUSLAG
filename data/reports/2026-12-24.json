@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "date": "2026-12-24",
-  "generated_at_utc": "2026-12-23T23:02:11.867959+00:00",
+  "generated_at_utc": "2026-12-23T23:41:56.221562+00:00",
   "run_provenance": {
-    "run_started_at_utc": "2026-12-23T23:00:03.076340+00:00",
-    "analysis_as_of_jst": "2026-12-24T08:00:03.076340+09:00",
+    "run_started_at_utc": "2026-12-23T23:40:02.740545+00:00",
+    "analysis_as_of_jst": "2026-12-24T08:40:02.740545+09:00",
     "target_date": "2026-12-24",
     "run_kind": "live_date",
     "input_snapshot_sha256": "0deabb6567be4493c9c7b433cce826710aaa8c841a83f09dcce6ef2bfcfff140",
@@ -3674,27 +3674,27 @@
       "price_raw": {
         "name": "price_raw",
         "status": "ok",
-        "updated_at": 1798066809.541945
+        "updated_at": 1798069207.4826257
       },
       "price_adjusted": {
         "name": "price_adjusted",
         "status": "ok",
-        "updated_at": 1798066812.5486665
+        "updated_at": 1798069209.939483
       },
       "factors": {
         "name": "factors",
         "status": "ok",
-        "updated_at": 1798066815.9655786
+        "updated_at": 1798069213.5878832
       },
       "actions": {
         "name": "actions",
         "status": "ok",
-        "updated_at": 1798066838.1391678
+        "updated_at": 1798069236.2838252
       },
       "data_status_refresh": {
         "name": "data_status_refresh",
         "status": "ok",
-        "updated_at": 1798066838.221251
+        "updated_at": 1798069236.3646615
       }
     }
   },
@@ -3703,8 +3703,8 @@
     "cached_date": "2026-12-24",
     "signal_date": "2026-12-23 00:00:00",
     "exec_jp_date": "2026-12-24",
-    "recorded_at": "2026/12/24 08:02:11",
-    "recorded_at_utc": "2026-12-23T23:02:11.863785+00:00",
+    "recorded_at": "2026/12/24 08:41:56",
+    "recorded_at_utc": "2026-12-23T23:41:56.217379+00:00",
     "operation_mode": "production",
     "exec_jp_date_source": "jpx_calendar",
     "tradeable": true,
@@ -3917,7 +3917,7 @@
     },
     "order_json": null
   },
-  "slack_fallback_text": "*JUSLAG 朝次実行完了* (2026-12-24 08:00 JST)\n\n*運用判断（当日preflight）*\n  この通知では当日preflightの状態は未確認。\n  当日の運用戦略preflightと照合結果を確認。以下の比較ライン判定は代用しない。\n  戦略: pca_sub_long_5d_manual_v2 / 寄成発注期限: 08:55 JST\n  朝の入力判定に当日open_gapは不要。発注承認・執行状態はこの通知では判定しない。\n\n*比較ラインのバックテスト（保存設定）*\n  Judge: 31点 / reject  |  Net After AR: -46.38%  |  R/R: -3.299  |  MDD: -89.42%\n\n*日次比較ライン判定* (執行日: 2026-12-24  |  US参照: 2026-12-23)\n  ✅ 売買あり\n  LONG:  エネルギー資源, 電機・精密, 銀行, 商社・卸売\n  SHORT: 不動産, 自動車・輸送機, 食品, 小売\n  Regime: uptrend / high_vol / rotation=weak_rotation  ⚠️ ['high_vol']\n\n*シグナル詳細*  候補強度: 0.0236  採用強度: 0.0236\n```\nLONG候補上位（閾値: ≥0.0）\n✅ 1. 1618.T  エネルギー資源  +0.0166  差:+0.0166\n✅ 2. 1625.T  電機・精密  +0.0114  差:+0.0114\n✅ 3. 1631.T  銀行  +0.0111  差:+0.0111\n✅ 4. 1629.T  商社・卸売  +0.0086  差:+0.0086\n最大LONG +0.0166 — 閾値まで +0.0166\n\nSHORT候補下位（閾値: ≤0.0）\n✅ 1. 1630.T  小売  -0.0123  差:+0.0123\n✅ 2. 1617.T  食品  -0.0121  差:+0.0121\n✅ 3. 1622.T  自動車・輸送機  -0.0120  差:+0.0120\n✅ 4. 1633.T  不動産  -0.0104  差:+0.0104\n最小SHORT -0.0123 — 閾値まで +0.0123\n\n全17銘柄: 最大 +0.0166 / 中央値 +0.0006 / 最小 -0.0123\n```",
+  "slack_fallback_text": "*JUSLAG 朝次実行完了* (2026-12-24 08:40 JST)\n\n*運用判断（当日preflight）*\n  この通知では当日preflightの状態は未確認。\n  当日の運用戦略preflightと照合結果を確認。以下の比較ライン判定は代用しない。\n  戦略: pca_sub_long_5d_manual_v2 / 寄成発注期限: 08:55 JST\n  朝の入力判定に当日open_gapは不要。発注承認・執行状態はこの通知では判定しない。\n\n*比較ラインのバックテスト（保存設定）*\n  Judge: 31点 / reject  |  Net After AR: -46.38%  |  R/R: -3.299  |  MDD: -89.42%\n\n*日次比較ライン判定* (執行日: 2026-12-24  |  US参照: 2026-12-23)\n  ✅ 売買あり\n  LONG:  エネルギー資源, 電機・精密, 銀行, 商社・卸売\n  SHORT: 不動産, 自動車・輸送機, 食品, 小売\n  Regime: uptrend / high_vol / rotation=weak_rotation  ⚠️ ['high_vol']\n\n*シグナル詳細*  候補強度: 0.0236  採用強度: 0.0236\n```\nLONG候補上位（閾値: ≥0.0）\n✅ 1. 1618.T  エネルギー資源  +0.0166  差:+0.0166\n✅ 2. 1625.T  電機・精密  +0.0114  差:+0.0114\n✅ 3. 1631.T  銀行  +0.0111  差:+0.0111\n✅ 4. 1629.T  商社・卸売  +0.0086  差:+0.0086\n最大LONG +0.0166 — 閾値まで +0.0166\n\nSHORT候補下位（閾値: ≤0.0）\n✅ 1. 1630.T  小売  -0.0123  差:+0.0123\n✅ 2. 1617.T  食品  -0.0121  差:+0.0121\n✅ 3. 1622.T  自動車・輸送機  -0.0120  差:+0.0120\n✅ 4. 1633.T  不動産  -0.0104  差:+0.0104\n最小SHORT -0.0123 — 閾値まで +0.0123\n\n全17銘柄: 最大 +0.0166 / 中央値 +0.0006 / 最小 -0.0123\n```",
   "decision_scopes": {
     "operational_manual": {
       "strategy_id": "pca_sub_long_5d_manual_v2",
