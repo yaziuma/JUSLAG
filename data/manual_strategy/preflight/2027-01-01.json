@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "strategy_id": "pca_sub_long_5d_manual_v2",
+  "as_of": "2027-01-01",
+  "checked_at_jst": "2027-01-01T08:15:02.304252+09:00",
+  "status": "SKIP",
+  "reason": "not_a_jpx_session"
+}
